@@ -1,0 +1,186 @@
+{
+  "providers": {
+    "wavespeed": {
+      "baseUrl": "https://llm.wavespeed.ai/v1",
+      "api": "openai-completions",
+      "apiKey": "xxxxxx",
+      "compat": {
+        "supportsDeveloperRole": false,
+        "supportsReasoningEffort": false
+      },
+      "models": [
+        {
+          "id": "anthropic/claude-sonnet-4.6",
+          "name": "Claude Sonnet 4.6",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "cost": { "input": 3, "output": 15, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "anthropic/claude-haiku-4.5",
+          "name": "Claude Haiku 4.5",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 200000,
+          "maxTokens": 64000,
+          "cost": { "input": 1.1, "output": 5.5, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "anthropic/claude-opus-4.6",
+          "name": "Claude Opus 4.6",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "maxTokens": 128000,
+          "cost": { "input": 5, "output": 25, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "moonshotai/kimi-k2.5",
+          "name": "Kimi K2.5",
+          "reasoning": false,
+          "input": ["text", "image"],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "cost": { "input": 0.6, "output": 3, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "z-ai/glm-5",
+          "name": "GLM 5",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 202752,
+          "maxTokens": 202752,
+          "cost": { "input": 1.1, "output": 3.52, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "google/gemini-3-flash-preview",
+          "name": "Gemini 3 Flash Preview",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 65535,
+          "cost": { "input": 0.55, "output": 3.30, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "google/gemini-3.1-flash-lite-preview",
+          "name": "Gemini 3.1 Flash Lite",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": { "input": 0.25, "output": 1.5, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "google/gemini-3.1-pro-preview",
+          "name": "Gemini 3.1 Pro Preview",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1048576,
+          "maxTokens": 65536,
+          "cost": { "input": 2, "output": 12, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "openai/gpt-5.3-codex",
+          "name": "GPT 5.3 Codex",
+          "reasoning": false,
+          "input": ["text", "image"],
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "cost": { "input": 1.75, "output": 14, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "openai/gpt-5.4",
+          "name": "GPT 5.4",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "cost": { "input": 2.5, "output": 15, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "openai/gpt-5.4-pro",
+          "name": "GPT 5.4 Pro",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1050000,
+          "maxTokens": 128000,
+          "cost": { "input": 30, "output": 180, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "openai/gpt-5.4-mini",
+          "name": "GPT 5.4 Mini",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "cost": { "input": 0.75, "output": 4.5, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "openai/gpt-5.4-nano",
+          "name": "GPT 5.4 Nano",
+          "reasoning": false,
+          "input": ["text", "image"],
+          "contextWindow": 400000,
+          "maxTokens": 128000,
+          "cost": { "input": 0.2, "output": 1.25, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "qwen/qwen3.5-plus-02-15",
+          "name": "Qwen 3.5 Plus",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "maxTokens": 65536,
+          "cost": { "input": 0.26, "output": 1.56, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "qwen/qwen3.5-flash-02-23",
+          "name": "Qwen 3.5 Flash",
+          "reasoning": true,
+          "input": ["text", "image"],
+          "contextWindow": 1000000,
+          "maxTokens": 65536,
+          "cost": { "input": 0.1, "output": 0.4, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "xiaomi/mimo-v2-pro",
+          "name": "MIMO V2 Pro",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 1048576,
+          "maxTokens": 131072,
+          "cost": { "input": 1, "output": 3, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "xiaomi/mimo-v2-omni",
+          "name": "MIMO V2 Omni",
+          "reasoning": false,
+          "input": ["text", "image"],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "cost": { "input": 0.4, "output": 2, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "xiaomi/mimo-v2-flash",
+          "name": "MIMO V2 Flash",
+          "reasoning": false,
+          "input": ["text"],
+          "contextWindow": 262144,
+          "maxTokens": 65536,
+          "cost": { "input": 0.099, "output": 0.319, "cacheRead": 0, "cacheWrite": 0 }
+        },
+        {
+          "id": "minimax/minimax-m2.7",
+          "name": "MiniMax 2.7",
+          "reasoning": true,
+          "input": ["text"],
+          "contextWindow": 204800,
+          "maxTokens": 131000,
+          "cost": { "input": 0.3, "output": 1.2, "cacheRead": 0, "cacheWrite": 0 }
+        }
+      ]
+    }
+  }
+}

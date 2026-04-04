@@ -1,0 +1,2418 @@
+{
+  "data": {
+    "configs": [
+      {
+        "config": {
+          "vision": true,
+          "max_context_tokens": 1000000,
+          "max_input_tokens": 872000,
+          "featured": true,
+          "max_output_tokens": 128000,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "anthropic/claude-opus-4.6",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 5,
+          "input_price_unit": 1000000,
+          "output_price": 25,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": -2000,
+        "status": 1
+      },
+      {
+        "config": {
+          "featured": true,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 32000,
+          "max_context_tokens": 200000
+        },
+        "model": "anthropic/claude-opus-4.5",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 5.5,
+          "input_price_unit": 1000000,
+          "output_price": 27.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": -1999,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 1000000,
+          "vision": true,
+          "featured": true,
+          "max_input_tokens": 872000,
+          "tool_choice": true,
+          "max_output_tokens": 128000
+        },
+        "model": "anthropic/claude-sonnet-4.6",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 3,
+          "input_price_unit": 1000000,
+          "output_price": 15,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1998,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 64000,
+          "max_context_tokens": 1000000,
+          "vision": true,
+          "tool_choice": true,
+          "featured": true
+        },
+        "model": "anthropic/claude-sonnet-4.5",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 3.3,
+          "input_price_unit": 1000000,
+          "output_price": 16.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1996,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "featured": true,
+          "max_output_tokens": 8192,
+          "max_context_tokens": 200000
+        },
+        "model": "anthropic/claude-3.5-haiku",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 0.88,
+          "input_price_unit": 1000000,
+          "output_price": 4.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1995,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 64000,
+          "max_context_tokens": 200000,
+          "vision": true,
+          "featured": true,
+          "tool_choice": true
+        },
+        "model": "anthropic/claude-haiku-4.5",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 1.1,
+          "input_price_unit": 1000000,
+          "output_price": 5.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1994,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 1000000,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 64000,
+          "featured": true
+        },
+        "model": "anthropic/claude-sonnet-4",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 3.3,
+          "input_price_unit": 1000000,
+          "output_price": 16.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1992,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_input_tokens": 922000,
+          "vision": true,
+          "max_context_tokens": 1050000,
+          "max_output_tokens": 128000,
+          "featured": true,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "openai/gpt-5.4-pro",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 30,
+          "input_price_unit": 1000000,
+          "output_price": 180,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1500,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 1050000,
+          "max_output_tokens": 128000,
+          "tool_choice": true,
+          "featured": true,
+          "max_input_tokens": 922000,
+          "vision": true
+        },
+        "model": "openai/gpt-5.4",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.5,
+          "input_price_unit": 1000000,
+          "output_price": 15,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1499,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_context_tokens": 400000,
+          "max_output_tokens": 128000,
+          "max_input_tokens": 272000,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "openai/gpt-5.3-codex",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.75,
+          "input_price_unit": 1000000,
+          "output_price": 14,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1498,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "support_formats": ["json_object", "json_schema"],
+          "tool_choice": true,
+          "featured": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 128000,
+          "max_input_tokens": 111616
+        },
+        "model": "openai/gpt-5.3-chat",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.75,
+          "input_price_unit": 1000000,
+          "output_price": 14,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1497,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000,
+          "featured": true,
+          "vision": true
+        },
+        "model": "openai/gpt-5.1",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "retry_times": 1,
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1495,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "featured": true,
+          "max_context_tokens": 400000,
+          "max_output_tokens": 128000,
+          "max_input_tokens": 272000
+        },
+        "model": "openai/gpt-5.4-nano",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.2,
+          "input_price_unit": 1000000,
+          "output_price": 1.25,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1494,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "tool_choice": true,
+          "featured": true,
+          "max_context_tokens": 400000,
+          "max_output_tokens": 128000,
+          "max_input_tokens": 272000,
+          "vision": true
+        },
+        "model": "openai/gpt-5.4-mini",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.75,
+          "input_price_unit": 1000000,
+          "output_price": 4.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1493,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_input_tokens": 983040,
+          "max_output_tokens": 65536,
+          "audio_input": true,
+          "tool_choice": true,
+          "max_context_tokens": 1048576,
+          "vision": true,
+          "featured": true
+        },
+        "model": "google/gemini-3.1-pro-preview",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 2,
+          "input_price_unit": 1000000,
+          "output_price": 12,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": -1399,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 1048576,
+          "max_output_tokens": 65536,
+          "vision": true,
+          "tool_choice": true,
+          "featured": false
+        },
+        "model": "google/gemini-3-pro-preview",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 2.2,
+          "input_price_unit": 1000000,
+          "output_price": 13.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": -1398,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 65536,
+          "max_output_tokens": 32768,
+          "vision": true,
+          "featured": true
+        },
+        "model": "google/gemini-3-pro-image-preview",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 2.2,
+          "input_price_unit": 1000000,
+          "output_price": 13.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": -1395,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_input_tokens": 983040,
+          "support_formats": ["json_object", "json_schema"],
+          "max_output_tokens": 65536,
+          "featured": true,
+          "max_context_tokens": 1048576,
+          "audio_input": true,
+          "vision": true
+        },
+        "model": "google/gemini-3.1-flash-lite-preview",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 0.25,
+          "input_price_unit": 1000000,
+          "output_price": 1.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": -1390,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 65536,
+          "max_context_tokens": 1048576,
+          "vision": true,
+          "tool_choice": true,
+          "featured": true
+        },
+        "model": "google/gemini-2.5-pro",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1389,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 65535,
+          "max_context_tokens": 1048576,
+          "vision": true,
+          "featured": true,
+          "tool_choice": true
+        },
+        "model": "google/gemini-2.5-flash",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 0.33,
+          "input_price_unit": 1000000,
+          "output_price": 2.75,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1388,
+        "status": 1
+      },
+      {
+        "config": {
+          "featured": true,
+          "max_context_tokens": 204800,
+          "max_input_tokens": 204800,
+          "tool_choice": true
+        },
+        "model": "minimax/minimax-m2.7",
+        "owner": "minimax",
+        "type": 1,
+        "price": {
+          "input_price": 0.3,
+          "input_price_unit": 1000000,
+          "output_price": 1.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1286,
+        "status": 1
+      },
+      {
+        "config": {
+          "featured": false,
+          "max_context_tokens": 204800,
+          "tool_choice": true,
+          "max_input_tokens": 196608
+        },
+        "model": "minimax/minimax-m2.5",
+        "owner": "minimax",
+        "type": 1,
+        "price": {
+          "input_price": 0.3,
+          "input_price_unit": 1000000,
+          "output_price": 1.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": -1000,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 202752,
+          "max_output_tokens": 202752,
+          "tool_choice": true,
+          "featured": false
+        },
+        "model": "z-ai/glm-5",
+        "owner": "z-ai",
+        "type": 1,
+        "price": {
+          "input_price": 1.1,
+          "input_price_unit": 1000000,
+          "output_price": 3.52,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 202752,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "z-ai/glm-4.7-flash",
+        "owner": "z-ai",
+        "type": 1,
+        "price": {
+          "input_price": 0.06,
+          "input_price_unit": 1000000,
+          "output_price": 0.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_input_tokens": 98304,
+          "max_context_tokens": 131072,
+          "max_output_tokens": 32768
+        },
+        "model": "aion-labs/aion-2.0",
+        "owner": "aion-labs",
+        "type": 1,
+        "price": {
+          "input_price": 0.8,
+          "input_price_unit": 1000000,
+          "output_price": 1.6,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 131072,
+          "max_output_tokens": 163840
+        },
+        "model": "nex-agi/deepseek-v3.1-nex-n1",
+        "owner": "nex-agi",
+        "type": 1,
+        "price": {
+          "input_price": 0.27,
+          "input_price_unit": 1000000,
+          "output_price": 1,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 131072,
+          "max_input_tokens": 917504,
+          "featured": false,
+          "tool_choice": true,
+          "support_formats": ["json_object"],
+          "max_context_tokens": 1048576
+        },
+        "model": "xiaomi/mimo-v2-pro",
+        "owner": "xiaomi",
+        "type": 1,
+        "price": {
+          "input_price": 1,
+          "input_price_unit": 1000000,
+          "output_price": 3,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_input_tokens": 196608,
+          "vision": true,
+          "max_context_tokens": 262144,
+          "support_formats": ["json_object"],
+          "audio_input": true,
+          "tool_choice": true,
+          "featured": false,
+          "max_output_tokens": 65536
+        },
+        "model": "xiaomi/mimo-v2-omni",
+        "owner": "xiaomi",
+        "type": 1,
+        "price": {
+          "input_price": 0.4,
+          "input_price_unit": 1000000,
+          "output_price": 2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "max_context_tokens": 36864,
+          "max_output_tokens": 36864
+        },
+        "model": "allenai/molmo-2-8b",
+        "owner": "allenai",
+        "type": 1,
+        "price": {
+          "input_price": 0.2,
+          "input_price_unit": 1000000,
+          "output_price": 0.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 65536,
+          "max_output_tokens": 65536,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "allenai/olmo-3-32b-think",
+        "owner": "allenai",
+        "type": 1,
+        "price": {
+          "input_price": 0.15,
+          "input_price_unit": 1000000,
+          "output_price": 0.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 65536,
+          "tool_choice": true
+        },
+        "model": "allenai/olmo-3.1-32b-instruct",
+        "owner": "allenai",
+        "type": 1,
+        "price": {
+          "input_price": 0.2,
+          "input_price_unit": 1000000,
+          "output_price": 0.6,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 65536,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 65536
+        },
+        "model": "allenai/olmo-3.1-32b-think",
+        "owner": "allenai",
+        "type": 1,
+        "price": {
+          "input_price": 0.15,
+          "input_price_unit": 1000000,
+          "output_price": 0.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "featured": true,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 262144,
+          "vision": true
+        },
+        "model": "moonshotai/kimi-k2.5",
+        "owner": "moonshotai",
+        "type": 1,
+        "price": {
+          "input_price": 0.6,
+          "input_price_unit": 1000000,
+          "output_price": 3,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 256000,
+          "tool_choice": true,
+          "max_context_tokens": 256000
+        },
+        "model": "stepfun/step-3.5-flash",
+        "owner": "stepfun",
+        "type": 1,
+        "price": {
+          "input_price": 0.1,
+          "input_price_unit": 1000000,
+          "output_price": 0.3,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 1000000,
+          "max_output_tokens": 65536,
+          "max_input_tokens": 934464,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "qwen/qwen3.5-plus-02-15",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.26,
+          "input_price_unit": 1000000,
+          "output_price": 1.56,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 1000000,
+          "max_output_tokens": 65536,
+          "max_input_tokens": 934464,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "qwen/qwen3.5-flash-02-23",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.1,
+          "input_price_unit": 1000000,
+          "output_price": 0.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 262144,
+          "vision": true
+        },
+        "model": "qwen/qwen3.5-9b",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.1,
+          "input_price_unit": 1000000,
+          "output_price": 0.15,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 65536,
+          "vision": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 262144,
+          "max_input_tokens": 196608,
+          "tool_choice": true
+        },
+        "model": "qwen/qwen3.5-397b-a17b",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.39,
+          "input_price_unit": 1000000,
+          "output_price": 2.34,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_output_tokens": 65536,
+          "vision": true,
+          "max_context_tokens": 262144,
+          "max_input_tokens": 196608
+        },
+        "model": "qwen/qwen3.5-35b-a3b",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.1625,
+          "input_price_unit": 1000000,
+          "output_price": 1.3,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_output_tokens": 65536,
+          "tool_choice": true,
+          "max_context_tokens": 262144,
+          "max_input_tokens": 196608
+        },
+        "model": "qwen/qwen3.5-27b",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.195,
+          "input_price_unit": 1000000,
+          "output_price": 1.56,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_input_tokens": 196608,
+          "vision": true,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 262144,
+          "max_output_tokens": 65536
+        },
+        "model": "qwen/qwen3.5-122b-a10b",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.26,
+          "input_price_unit": 1000000,
+          "output_price": 2.08,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 262144,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_output_tokens": 131072,
+          "max_input_tokens": 131072,
+          "vision": true
+        },
+        "model": "bytedance-seed/seed-2.0-lite",
+        "owner": "bytedance-seed",
+        "type": 1,
+        "price": {
+          "input_price": 0.25,
+          "input_price_unit": 1000000,
+          "output_price": 2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 262144,
+          "max_output_tokens": 131072,
+          "max_input_tokens": 131072,
+          "vision": true,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "bytedance-seed/seed-2.0-mini",
+        "owner": "bytedance-seed",
+        "type": 1,
+        "price": {
+          "input_price": 0.1,
+          "input_price_unit": 1000000,
+          "output_price": 0.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 16384,
+          "audio_input": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 128000,
+          "max_input_tokens": 111616,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-4o-audio-preview",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.5,
+          "input_price_unit": 1000000,
+          "output_price": 10,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 32768,
+          "max_input_tokens": 229376,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 262144
+        },
+        "model": "qwen/qwen3-max-thinking",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.78,
+          "input_price_unit": 1000000,
+          "output_price": 3.9,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 262144
+        },
+        "model": "mistralai/devstral-2512",
+        "owner": "mistralai",
+        "type": 1,
+        "price": {
+          "input_price": 0.4,
+          "input_price_unit": 1000000,
+          "output_price": 2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 163840,
+          "max_output_tokens": 163840,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "deepseek/deepseek-v3.2-speciale",
+        "owner": "deepseek",
+        "type": 1,
+        "price": {
+          "input_price": 0.4,
+          "input_price_unit": 1000000,
+          "output_price": 1.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 32768
+        },
+        "model": "essentialai/rnj-1-instruct",
+        "owner": "essentialai",
+        "type": 1,
+        "price": {
+          "input_price": 0.15,
+          "input_price_unit": 1000000,
+          "output_price": 0.15,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 65536,
+          "max_output_tokens": 65536,
+          "vision": true,
+          "image_generation": true
+        },
+        "model": "google/gemini-3.1-flash-image-preview",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 0.5,
+          "input_price_unit": 1000000,
+          "output_price": 3,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "support_formats": ["json_object", "json_schema"],
+          "max_output_tokens": 65536,
+          "max_input_tokens": 983040,
+          "tool_choice": true,
+          "vision": true,
+          "audio_input": true,
+          "max_context_tokens": 1048576
+        },
+        "model": "google/gemini-3.1-pro-preview-customtools",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 2,
+          "input_price_unit": 1000000,
+          "output_price": 12,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 256000,
+          "max_output_tokens": 128000,
+          "max_input_tokens": 128000,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "kwaipilot/kat-coder-pro",
+        "owner": "kwaipilot",
+        "type": 1,
+        "price": {
+          "input_price": 0.207,
+          "input_price_unit": 1000000,
+          "output_price": 0.828,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": { "max_context_tokens": 32768 },
+        "model": "liquid/lfm-2-24b-a2b",
+        "owner": "liquid",
+        "type": 1,
+        "price": {
+          "input_price": 0.03,
+          "input_price_unit": 1000000,
+          "output_price": 0.12,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 0,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 262144,
+          "max_output_tokens": 65536,
+          "max_input_tokens": 196608,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "qwen/qwen3-coder-next",
+        "owner": "qwen",
+        "type": 1,
+        "price": {
+          "input_price": 0.077,
+          "input_price_unit": 1000000,
+          "output_price": 0.33,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 6,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 4096,
+          "max_context_tokens": 200000
+        },
+        "model": "anthropic/claude-3-haiku",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 0.275,
+          "input_price_unit": 1000000,
+          "output_price": 1.375,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 9,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000
+        },
+        "model": "openai/gpt-5.2-pro",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 23.1,
+          "input_price_unit": 1000000,
+          "output_price": 184.8,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 11,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 32768
+        },
+        "model": "mistralai/mixtral-8x7b-instruct",
+        "owner": "mistralai",
+        "type": 1,
+        "price": {
+          "input_price": 0.594,
+          "input_price_unit": 1000000,
+          "output_price": 0.594,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 12,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_input_tokens": 111616,
+          "audio_input": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 128000,
+          "max_output_tokens": 16384
+        },
+        "model": "openai/gpt-audio-mini",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.66,
+          "input_price_unit": 1000000,
+          "output_price": 2.64,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 13,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 128000
+        },
+        "model": "openai/gpt-5.2-chat",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.925,
+          "input_price_unit": 1000000,
+          "output_price": 15.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 14,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 262144,
+          "tool_choice": true,
+          "support_formats": ["json_object", "json_schema"]
+        },
+        "model": "xiaomi/mimo-v2-flash",
+        "owner": "xiaomi",
+        "type": 1,
+        "price": {
+          "input_price": 0.099,
+          "input_price_unit": 1000000,
+          "output_price": 0.319,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 15,
+        "status": 1
+      },
+      {
+        "config": {
+          "audio_input": true,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 128000,
+          "max_output_tokens": 16384,
+          "max_input_tokens": 111616
+        },
+        "model": "openai/gpt-audio",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.75,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 15,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_input_tokens": 272000,
+          "support_formats": ["json_object", "json_schema"],
+          "max_context_tokens": 400000,
+          "max_output_tokens": 128000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-5.2-codex",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.925,
+          "input_price_unit": 1000000,
+          "output_price": 15.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 15,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-5.2",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.925,
+          "input_price_unit": 1000000,
+          "output_price": 15.4,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 15,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 128000,
+          "tool_choice": true,
+          "max_output_tokens": 4096
+        },
+        "model": "mistralai/mistral-large",
+        "owner": "mistralai",
+        "type": 1,
+        "price": {
+          "input_price": 2.2,
+          "input_price_unit": 1000000,
+          "output_price": 6.6,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 16,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 128000
+        },
+        "model": "openai/gpt-5.1-codex-max",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 16,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 100000,
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-5.1-codex-mini",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.275,
+          "input_price_unit": 1000000,
+          "output_price": 2.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 17,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 128000
+        },
+        "model": "openai/gpt-5.1-codex",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 18,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 4096,
+          "max_context_tokens": 65536,
+          "tool_choice": true
+        },
+        "model": "mistralai/mixtral-8x22b-instruct",
+        "owner": "mistralai",
+        "type": 1,
+        "price": {
+          "input_price": 2.2,
+          "input_price_unit": 1000000,
+          "output_price": 6.6,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 19,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 16384, "max_context_tokens": 65536 },
+        "model": "microsoft/wizardlm-2-8x22b",
+        "owner": "microsoft",
+        "type": 1,
+        "price": {
+          "input_price": 0.528,
+          "input_price_unit": 1000000,
+          "output_price": 0.528,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 19,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 128000,
+          "vision": true
+        },
+        "model": "openai/gpt-5.1-chat",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 19,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true,
+          "image_generation": true
+        },
+        "model": "openai/gpt-5-image-mini",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.75,
+          "input_price_unit": 1000000,
+          "output_price": 2.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 21,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 8192,
+          "max_context_tokens": 200000
+        },
+        "model": "anthropic/claude-3.5-sonnet",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 6.6,
+          "input_price_unit": 1000000,
+          "output_price": 33,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 22,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "image_generation": true,
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000
+        },
+        "model": "openai/gpt-5-image",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 11,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 22,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 32000,
+          "max_context_tokens": 200000,
+          "vision": true
+        },
+        "model": "anthropic/claude-opus-4",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 16.5,
+          "input_price_unit": 1000000,
+          "output_price": 82.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": 23,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-5-codex",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 23,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 4096,
+          "max_context_tokens": 200000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "anthropic/claude-opus-4.1",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 16.5,
+          "input_price_unit": 1000000,
+          "output_price": 82.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 1800,
+          "stream_request_timeout": 1800
+        },
+        "discount_rate": 1,
+        "sort_order": 24,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 128000
+        },
+        "model": "openai/gpt-5-chat",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 24,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 64000,
+          "max_context_tokens": 200000,
+          "vision": true
+        },
+        "model": "anthropic/claude-3.7-sonnet",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 3.3,
+          "input_price_unit": 1000000,
+          "output_price": 16.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 25,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-5-mini",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.275,
+          "input_price_unit": 1000000,
+          "output_price": 2.2,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 25,
+        "status": 1
+      },
+      {
+        "config": { "max_context_tokens": 8000, "max_output_tokens": 2000 },
+        "model": "mancer/weaver",
+        "owner": "mancer",
+        "type": 1,
+        "price": {
+          "input_price": 0.825,
+          "input_price_unit": 1000000,
+          "output_price": 1.1,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 25,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 4096, "max_context_tokens": 6144 },
+        "model": "undi95/remm-slerp-l2-13b",
+        "owner": "undi95",
+        "type": 1,
+        "price": {
+          "input_price": 0.495,
+          "input_price_unit": 1000000,
+          "output_price": 0.715,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 26,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 64000,
+          "max_context_tokens": 200000,
+          "vision": true
+        },
+        "model": "anthropic/claude-3.7-sonnet:thinking",
+        "owner": "anthropic",
+        "type": 1,
+        "price": {
+          "input_price": 3.3,
+          "input_price_unit": 1000000,
+          "output_price": 16.5,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 26,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 128000,
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-5-nano",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.055,
+          "input_price_unit": 1000000,
+          "output_price": 0.44,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 26,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 4096, "max_context_tokens": 8192 },
+        "model": "meta-llama/llama-guard-2-8b",
+        "owner": "meta-llama",
+        "type": 1,
+        "price": {
+          "input_price": 0.22,
+          "input_price_unit": 1000000,
+          "output_price": 0.22,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 26,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 4096, "max_context_tokens": 4096 },
+        "model": "neversleep/noromaid-20b",
+        "owner": "neversleep",
+        "type": 1,
+        "price": {
+          "input_price": 1.1,
+          "input_price_unit": 1000000,
+          "output_price": 1.925,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 27,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 400000,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 128000
+        },
+        "model": "openai/gpt-5",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 1.375,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 27,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 65536,
+          "max_context_tokens": 131072,
+          "tool_choice": true
+        },
+        "model": "openai/gpt-oss-safeguard-20b",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.0825,
+          "input_price_unit": 1000000,
+          "output_price": 0.33,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 28,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 4096,
+          "max_context_tokens": 131072
+        },
+        "model": "openai/gpt-oss-120b:exacto",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.0429,
+          "input_price_unit": 1000000,
+          "output_price": 0.209,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 29,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 32768,
+          "max_context_tokens": 1047576
+        },
+        "model": "openai/gpt-4.1",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.2,
+          "input_price_unit": 1000000,
+          "output_price": 8.8,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 30,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 1047576,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 32768
+        },
+        "model": "openai/gpt-4.1-mini",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.44,
+          "input_price_unit": 1000000,
+          "output_price": 1.76,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 31,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_output_tokens": 8192,
+          "max_context_tokens": 8192,
+          "tool_choice": true
+        },
+        "model": "sao10k/l3-euryale-70b",
+        "owner": "sao10k",
+        "type": 1,
+        "price": {
+          "input_price": 1.628,
+          "input_price_unit": 1000000,
+          "output_price": 1.628,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 31,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 4096, "max_context_tokens": 8192 },
+        "model": "google/gemma-2-9b-it",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 0.033,
+          "input_price_unit": 1000000,
+          "output_price": 0.099,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 31,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 32768,
+          "max_context_tokens": 1047576,
+          "vision": true
+        },
+        "model": "openai/gpt-4.1-nano",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.11,
+          "input_price_unit": 1000000,
+          "output_price": 0.44,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 32,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 16384, "max_context_tokens": 128000 },
+        "model": "openai/gpt-4o-mini-search-preview",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.165,
+          "input_price_unit": 1000000,
+          "output_price": 0.66,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 33,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 4096, "max_context_tokens": 8192 },
+        "model": "google/gemma-2-27b-it",
+        "owner": "google",
+        "type": 1,
+        "price": {
+          "input_price": 0.715,
+          "input_price_unit": 1000000,
+          "output_price": 0.715,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 34,
+        "status": 1
+      },
+      {
+        "config": { "max_output_tokens": 16384, "max_context_tokens": 128000 },
+        "model": "openai/gpt-4o-search-preview",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.75,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 34,
+        "status": 1
+      },
+      {
+        "config": {
+          "max_context_tokens": 128000,
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 16384
+        },
+        "model": "openai/gpt-4o-2024-11-20",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.75,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 35,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 4096,
+          "max_context_tokens": 131072
+        },
+        "model": "meta-llama/llama-3.1-70b-instruct",
+        "owner": "meta-llama",
+        "type": 1,
+        "price": {
+          "input_price": 0.44,
+          "input_price_unit": 1000000,
+          "output_price": 0.44,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 36,
+        "status": 1
+      },
+      {
+        "config": {
+          "tool_choice": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 131072
+        },
+        "model": "mistralai/mistral-nemo",
+        "owner": "mistralai",
+        "type": 1,
+        "price": {
+          "input_price": 0.022,
+          "input_price_unit": 1000000,
+          "output_price": 0.044,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 36,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 128000
+        },
+        "model": "openai/gpt-4o-2024-08-06",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 2.75,
+          "input_price_unit": 1000000,
+          "output_price": 11,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 37,
+        "status": 1
+      },
+      {
+        "config": {
+          "vision": true,
+          "tool_choice": true,
+          "max_output_tokens": 16384,
+          "max_context_tokens": 128000
+        },
+        "model": "openai/gpt-4o-mini-2024-07-18",
+        "owner": "openai",
+        "type": 1,
+        "price": {
+          "input_price": 0.165,
+          "input_price_unit": 1000000,
+          "output_price": 0.66,
+          "output_price_unit": 1000000
+        },
+        "timeout_config": {
+          "request_timeout": 900,
+          "stream_request_timeout": 600
+        },
+        "discount_rate": 1,
+        "sort_order": 38,
+        "status": 1
+      }
+    ],
+    "total": 306
+  },
+  "success": true
+}

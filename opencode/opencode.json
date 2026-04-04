@@ -1,0 +1,367 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "wavespeed": {
+      "npm": "@ai-sdk/openai-compatible",
+      "options": {
+        "baseURL": "https://llm.wavespeed.ai/v1",
+        "apiKey": "xxxxxxxxxxxxxxxx"
+      },
+      "models": {
+        "anthropic/claude-sonnet-4.6": {
+          "name": "Claude Sonnet 4.6",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1000000,
+            "input": 872000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 3,
+            "output": 15
+          }
+        },
+        "anthropic/claude-haiku-4.5": {
+          "name": "Claude Haiku 4.5",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 200000,
+            "output": 64000
+          },
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 1.1,
+            "output": 5.5
+          }
+        },
+        "anthropic/claude-opus-4.6": {
+          "name": "Claude Opus 4.6",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1000000,
+            "input": 872000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 5,
+            "output": 25
+          }
+        },
+        "moonshotai/kimi-k2.5": {
+          "name": "Kimi K2.5",
+          "tool_call": true,
+          "attachment": true,
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text", "image", "pdf"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.6,
+            "output": 3
+          }
+        },
+        "z-ai/glm-5": {
+          "name": "GLM 5",
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 202752,
+            "output": 202752
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 1.1,
+            "output": 3.52
+          }
+        },
+        "google/gemini-3-flash-preview": {
+          "name": "Gemini 3 Flash Preview",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1048576,
+            "output": 65535
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.55,
+            "output": 3.30
+          }
+        },
+        "google/gemini-3.1-flash-lite-preview": {
+          "name": "Gemini 3.1 Flash Lite Preview",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1048576,
+            "input": 983040,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text", "image", "audio", "video"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.25,
+            "output": 1.5
+          }
+        },
+        "google/gemini-3.1-pro-preview": {
+          "name": "Gemini 3.1 Pro Preview",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1048576,
+            "input": 983040,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text", "image", "audio", "video"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 2,
+            "output": 12
+          }
+        },
+        "openai/gpt-5.4": {
+          "name": "GPT 5.4",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 2.5,
+            "output": 15
+          }
+        },
+        "openai/gpt-5.4-pro": {
+          "name": "GPT 5.4 Pro",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1050000,
+            "input": 922000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 30,
+            "output": 180
+          }
+        },
+        "openai/gpt-5.4-mini": {
+          "name": "GPT 5.4 Mini",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 400000,
+            "input": 272000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.75,
+            "output": 4.5
+          }
+        },
+        "openai/gpt-5.4-nano": {
+          "name": "GPT 5.4 Nano",
+          "tool_call": true,
+          "attachment": true,
+          "limit": {
+            "context": 400000,
+            "input": 272000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.2,
+            "output": 1.25
+          }
+        },
+        "openai/gpt-5.3-codex": {
+          "name": "GPT 5.3 Codex",
+          "tool_call": true,
+          "attachment": true,
+          "limit": {
+            "context": 400000,
+            "input": 272000,
+            "output": 128000
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 1.75,
+            "output": 14
+          }
+        },
+        "qwen/qwen3.5-plus-02-15": {
+          "name": "Qwen 3.5 Plus",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1000000,
+            "input": 934464,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.26,
+            "output": 1.56
+          }
+        },
+        "qwen/qwen3.5-flash-02-23": {
+          "name": "Qwen 3.5 Flash",
+          "tool_call": true,
+          "reasoning": true,
+          "attachment": true,
+          "limit": {
+            "context": 1000000,
+            "input": 934464,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text", "image"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.1,
+            "output": 0.4
+          }
+        },
+        "xiaomi/mimo-v2-pro": {
+          "name": "MIMO V2 Pro",
+          "tool_call": true,
+          "limit": {
+            "context": 1048576,
+            "input": 917504,
+            "output": 131072
+          },
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 1,
+            "output": 3
+          }
+        },
+        "xiaomi/mimo-v2-omni": {
+          "name": "MIMO V2 Omni",
+          "tool_call": true,
+          "attachment": true,
+          "limit": {
+            "context": 262144,
+            "input": 196608,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text", "image", "audio"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.4,
+            "output": 2
+          }
+        },
+        "xiaomi/mimo-v2-flash": {
+          "name": "MIMO V2 Flash",
+          "tool_call": true,
+          "limit": {
+            "context": 262144,
+            "output": 65536
+          },
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.099,
+            "output": 0.319
+          }
+        },
+        "minimax/minimax-m2.7": {
+          "name": "MiniMax 2.7",
+          "tool_call": true,
+          "reasoning": true,
+          "limit": {
+            "context": 204800,
+            "input": 204800,
+            "output": 131000
+          },
+          "modalities": {
+            "input": ["text"],
+            "output": ["text"]
+          },
+          "cost": {
+            "input": 0.3,
+            "output": 1.2
+          }
+        }
+      }
+    }
+  },
+  "mcp": {
+    "context7": {
+      "type": "remote",
+      "url": "https://mcp.context7.com/mcp",
+      "enabled": true
+    }
+  }
+}
