@@ -1,0 +1,9 @@
+/bin
+/install
+/npm
+/session
+auth.json
+mcp-auth.json
+mcp.json
+models-store.json
+models.json

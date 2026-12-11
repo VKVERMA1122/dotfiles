@@ -1,12 +1,53 @@
 {
-  "lastChangelogVersion": "0.65.0",
-  "hideThinkingBlock": false,
-  "defaultThinkingLevel": "minimal",
-  "defaultProvider": "wavespeed",
-  "defaultModel": "qwen/qwen3.5-plus-02-15",
+  "lastChangelogVersion": "1.9.1",
+  "theme": "system/system",
+  "defaultProvider": "opencode-go",
+  "defaultModel": "claude-haiku-5-5",
+  "defaultThinkingLevel": "max",
   "packages": [
-    "npm:pi-web-access",
-    "npm:@apmantza/greedysearch-pi",
-    "npm:@tintinweb/pi-subagents"
-  ]
+    "npm:@juicesharp/rpiv-ask-user-question",
+    "npm:@juicesharp/rpiv-btw",
+    "npm:@juicesharp/rpiv-todo",
+    "npm:@narumitw/pi-plan-mode"
+  ],
+  "collapseChangelog": true,
+  "quietStartup": false,
+  "enableInstallTelemetry": false,
+  "tuiMode": "fullscreen",
+  "retry": {
+    "enabled": true,
+    "maxRetries": 6,
+    "baseDelayMs": 5000,
+    "provider": {
+      "maxRetries": 0,
+      "maxRetryDelayMs": 120000
+    }
+  },
+  "rateLimits": {},
+  "hideThinkingBlock": true,
+  "defaultTools": [
+    "read",
+    "bash",
+    "edit",
+    "write",
+    "codemode",
+    "tool_search"
+  ],
+  "enabledModels": [],
+  "terminal": {
+    "showTerminalProgress": true
+  },
+  "extensionChangelogVersions": {
+    "{\"source\":\"npm:@narumitw/pi-plan-mode\",\"scope\":\"user\"}": "0.66.0"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
+  },
+  "extensions": [
+    "/home/vkverma/.local/share/opencode-console/cli/pi-extension.js"
+  ],
+  "radiusIntroShown": true
 }

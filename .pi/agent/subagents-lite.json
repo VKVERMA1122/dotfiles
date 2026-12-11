@@ -1,0 +1,11 @@
+{
+  "agent": {
+    "systemPromptMode": "replace",
+    "includeContextFiles": true,
+    "outputTranscript": true,
+    "disableDefaultAgents": true
+  },
+  "concurrency": {
+    "default": 3
+  }
+}
